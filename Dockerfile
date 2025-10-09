@@ -12,4 +12,4 @@ COPY . .
 
 EXPOSE 8000
 
-CMD reflex run --env prod --backend-only, --port 8000
+CMD reflex run --env prod --frontend-only --port 3000
