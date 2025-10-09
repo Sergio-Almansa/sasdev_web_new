@@ -10,6 +10,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-EXPOSE 8000
-
-CMD reflex run --env prod --frontend-only --port 3000
+CMD reflex run --env prod --frontend-only --frontend-port 3000
