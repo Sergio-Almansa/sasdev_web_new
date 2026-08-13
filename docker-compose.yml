@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  reflex_web:
+    build: .
+    container_name: sergioalmansa_dev_web
+    restart: unless-stopped
+    ports:
+      - "3000:3000" 
+      - "8000:8000"
+    environment:
+      # Esta URL es fundamental. Es la que el frontend (en el navegador del usuario) 
+      # usará para hablar con el backend por WebSockets.
+      - API_URL=https://api.sergioalmansa.dev
