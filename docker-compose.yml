@@ -6,7 +6,7 @@ services:
     container_name: sergioalmansa_dev_web
     restart: unless-stopped
     ports:
-      - "3000:3000" 
+      - "3005:3000" 
       - "8000:8000"
     environment:
       # Esta URL es fundamental. Es la que el frontend (en el navegador del usuario) 
