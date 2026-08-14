@@ -1,2 +1,2 @@
-
 reflex==0.8.14.post1
+pydantic<2.10
